@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "iteriodev-comfort",
+      "kind": "tool",
+      "version": "0.8.5",
+      "title": "Comfort",
+      "description": "Developer test build for Deano's parked iDrive 7 testing. Not an official IterioDev release.",
+      "author": "IterioDev",
+      "artifact": {
+        "name": "iteriodev-comfort@0.8.5.tgz",
+        "size": 93977,
+        "sha256": "f09aad821a8af242c09e8bbeef34b7d491eaf769dbe6d95c0b3dab0626af38a9",
+        "url": "https://raw.githubusercontent.com/dino15309/car-apps/seats-comfort-dev-store/developer-store/packages/iteriodev-comfort%400.8.5.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.8.35"
+      },
+      "optional": true,
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "iteriodev_seats",
+      "kind": "app",
+      "version": "1.7.12",
+      "title": "Seats",
+      "description": "Developer test build for Deano's parked iDrive 7 testing. Not an official IterioDev release.",
+      "author": "IterioDev",
+      "artifact": {
+        "name": "iteriodev_seats@1.7.12.tgz",
+        "size": 1155726,
+        "sha256": "3a8c1448a8d77157769fe6a518b54cbe619e9556e16bf70e846a0b5f7b96437b",
+        "url": "https://raw.githubusercontent.com/dino15309/car-apps/seats-comfort-dev-store/developer-store/packages/iteriodev_seats%401.7.12.tgz"
+      },
+      "build": "unit",
+      "requires": {
+        "iteriodev-comfort": "0.8.5",
+        "mgu-deploy": "0.8.35"
+      },
+      "mguNeeds": [
+        "renderer"
+      ],
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    }
+  ]
+}
