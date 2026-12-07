@@ -4,15 +4,15 @@
     {
       "id": "iteriodev-comfort",
       "kind": "tool",
-      "version": "0.8.5",
+      "version": "0.8.12",
       "title": "Comfort",
-      "description": "Developer test build for Deano's parked iDrive 7 testing. Not an official IterioDev release.",
+      "description": "Developer candidate for a separately authorized parked Tailscale test.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev-comfort@0.8.5.tgz",
-        "size": 93977,
-        "sha256": "f09aad821a8af242c09e8bbeef34b7d491eaf769dbe6d95c0b3dab0626af38a9",
-        "url": "https://raw.githubusercontent.com/dino15309/car-apps/seats-comfort-dev-store/developer-store/packages/iteriodev-comfort%400.8.5.tgz"
+        "name": "iteriodev-comfort@0.8.12.tgz",
+        "size": 93978,
+        "sha256": "f829dc061e578ba3550855c1707d6e04ef535274b76db85d8eb6081633d1f913",
+        "url": "packages/iteriodev-comfort%400.8.12.tgz"
       },
       "requires": {
         "mgu-deploy": "0.8.35"
@@ -26,19 +26,19 @@
     {
       "id": "iteriodev_seats",
       "kind": "app",
-      "version": "1.7.12",
+      "version": "1.7.18",
       "title": "Seats",
-      "description": "Developer test build for Deano's parked iDrive 7 testing. Not an official IterioDev release.",
+      "description": "Developer candidate for a separately authorized parked Tailscale test.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev_seats@1.7.12.tgz",
-        "size": 1155726,
-        "sha256": "3a8c1448a8d77157769fe6a518b54cbe619e9556e16bf70e846a0b5f7b96437b",
-        "url": "https://raw.githubusercontent.com/dino15309/car-apps/seats-comfort-dev-store/developer-store/packages/iteriodev_seats%401.7.12.tgz"
+        "name": "iteriodev_seats@1.7.18.tgz",
+        "size": 1178356,
+        "sha256": "041d61e2a22ebf30145d0e473082e11dd77898408315fa1db423294768e5b613",
+        "url": "packages/iteriodev_seats%401.7.18.tgz"
       },
       "build": "unit",
       "requires": {
-        "iteriodev-comfort": "0.8.5",
+        "iteriodev-comfort": "0.8.12",
         "mgu-deploy": "0.8.35"
       },
       "mguNeeds": [
