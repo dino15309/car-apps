@@ -2,6 +2,13 @@
 
 Seats is cataloged separately from the Comfort service. MGU Store links the Seats source archive against the SDK already on the head unit.
 
+## 1.7.21
+
+- Bookmark the Seats tile to an iDrive 7 favorites button from 1 to 8. The shortcut opens Seats without requesting movement.
+- Save logs now accepts only Comfort 0.8.12 and 0.8.13 and records the version observed during capture. Unsupported or changing versions are refused.
+- Native capture and the packaged QR, private grant, ZIP import, Close, cutoff and restart checks passed on Node 8.9.4 and 8.16.2. Store linker and packer tests used 0.8.35 and 0.8.42 with a synthetic SDK fixture.
+- Physical favorites registration and iPhone download require a parked check.
+
 ## 1.7.19
 
 - Fix app-local source linking by using explicit module filenames throughout the exporter.

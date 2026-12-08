@@ -26,15 +26,15 @@
     {
       "id": "iteriodev_seats",
       "kind": "app",
-      "version": "1.7.19",
+      "version": "1.7.21",
       "title": "Seats",
-      "description": "Developer candidate for a separately authorized parked Tailscale test.",
+      "description": "Developer test for the iDrive 7 favorites shortcut and Save logs on Comfort 0.8.12 and 0.8.13.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev_seats@1.7.19.tgz",
-        "size": 1178354,
-        "sha256": "c1676cb60be3cadc43a6480cbb9b4938c1b305702c333cf000e8b66154a1133e",
-        "url": "packages/iteriodev_seats%401.7.19.tgz"
+        "name": "iteriodev_seats@1.7.21.tgz",
+        "size": 1178423,
+        "sha256": "1b610a1bbf002b462329eb01eeb239c306b4661a26dca072603370503dc76c6f",
+        "url": "packages/iteriodev_seats%401.7.21.tgz"
       },
       "build": "unit",
       "requires": {
