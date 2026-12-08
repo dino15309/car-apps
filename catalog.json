@@ -4,15 +4,15 @@
     {
       "id": "iteriodev-comfort",
       "kind": "tool",
-      "version": "0.8.12",
+      "version": "0.8.15",
       "title": "Comfort",
-      "description": "Developer candidate for a separately authorized parked Tailscale test.",
+      "description": "Enables Comfort at boot while preserving existing seat settings.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev-comfort@0.8.12.tgz",
-        "size": 93978,
-        "sha256": "f829dc061e578ba3550855c1707d6e04ef535274b76db85d8eb6081633d1f913",
-        "url": "packages/iteriodev-comfort%400.8.12.tgz"
+        "name": "iteriodev-comfort@0.8.15.tgz",
+        "size": 95021,
+        "sha256": "50c2554af7db30f530fbce4c4029a275a8c671085f142c0b1c68260dc2187abc",
+        "url": "packages/iteriodev-comfort%400.8.15.tgz"
       },
       "requires": {
         "mgu-deploy": "0.8.35"
@@ -26,15 +26,15 @@
     {
       "id": "iteriodev_seats",
       "kind": "app",
-      "version": "1.7.22",
+      "version": "1.7.23",
       "title": "Seats",
-      "description": "Adds Save Logs support for the Comfort 0.8.14 packaging repair.",
+      "description": "Adds Save Logs compatibility with Comfort 0.8.15.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev_seats@1.7.22.tgz",
-        "size": 1178424,
-        "sha256": "98c29db53f110c4bb53915cf44e1f9240e079698786efd3264241f0e8aa6d151",
-        "url": "packages/iteriodev_seats%401.7.22.tgz"
+        "name": "iteriodev_seats@1.7.23.tgz",
+        "size": 1178429,
+        "sha256": "1d19a8ad54ef4565e9f76f5c2b797224472a91d82b24a6f3725d7de604c0157b",
+        "url": "packages/iteriodev_seats%401.7.23.tgz"
       },
       "build": "unit",
       "requires": {
