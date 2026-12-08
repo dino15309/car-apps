@@ -26,15 +26,15 @@
     {
       "id": "iteriodev_seats",
       "kind": "app",
-      "version": "1.7.18",
+      "version": "1.7.19",
       "title": "Seats",
       "description": "Developer candidate for a separately authorized parked Tailscale test.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev_seats@1.7.18.tgz",
-        "size": 1178356,
-        "sha256": "041d61e2a22ebf30145d0e473082e11dd77898408315fa1db423294768e5b613",
-        "url": "packages/iteriodev_seats%401.7.18.tgz"
+        "name": "iteriodev_seats@1.7.19.tgz",
+        "size": 1178354,
+        "sha256": "c1676cb60be3cadc43a6480cbb9b4938c1b305702c333cf000e8b66154a1133e",
+        "url": "packages/iteriodev_seats%401.7.19.tgz"
       },
       "build": "unit",
       "requires": {
