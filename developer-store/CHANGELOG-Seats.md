@@ -2,6 +2,11 @@
 
 Seats is cataloged separately from the Comfort service. MGU Store links the Seats source archive against the SDK already on the head unit.
 
+## 1.7.22
+
+- Save Logs accepts Comfort 0.8.14 alongside 0.8.12 and 0.8.13.
+- Comfort 0.8.12 remains the Store minimum, so Seats can update first.
+
 ## 1.7.21
 
 - Bookmark the Seats tile to an iDrive 7 favorites button from 1 to 8. The shortcut opens Seats without requesting movement.

@@ -4,15 +4,15 @@
     {
       "id": "iteriodev-comfort",
       "kind": "tool",
-      "version": "0.8.13",
+      "version": "0.8.14",
       "title": "Comfort",
-      "description": "Developer test for interrupt recovery across Comfort restarts and improved Hall diagnostics.",
+      "description": "Repairs the internal file checksums for the tested Comfort 0.8.13 payload.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev-comfort@0.8.13.tgz",
-        "size": 96077,
-        "sha256": "86106428247547255dcf0317fb30123895a2d48a0f09f636982a29fafce159f2",
-        "url": "packages/iteriodev-comfort%400.8.13.tgz"
+        "name": "iteriodev-comfort@0.8.14.tgz",
+        "size": 96116,
+        "sha256": "2622483e5316b7c5bee488d83e89d611efb03cd35bb11969e7dee02da3ea86bb",
+        "url": "packages/iteriodev-comfort%400.8.14.tgz"
       },
       "requires": {
         "mgu-deploy": "0.8.35"
@@ -26,15 +26,15 @@
     {
       "id": "iteriodev_seats",
       "kind": "app",
-      "version": "1.7.21",
+      "version": "1.7.22",
       "title": "Seats",
-      "description": "Developer test for the iDrive 7 favorites shortcut and Save logs on Comfort 0.8.12 and 0.8.13.",
+      "description": "Adds Save Logs support for the Comfort 0.8.14 packaging repair.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev_seats@1.7.21.tgz",
-        "size": 1178423,
-        "sha256": "1b610a1bbf002b462329eb01eeb239c306b4661a26dca072603370503dc76c6f",
-        "url": "packages/iteriodev_seats%401.7.21.tgz"
+        "name": "iteriodev_seats@1.7.22.tgz",
+        "size": 1178424,
+        "sha256": "98c29db53f110c4bb53915cf44e1f9240e079698786efd3264241f0e8aa6d151",
+        "url": "packages/iteriodev_seats%401.7.22.tgz"
       },
       "build": "unit",
       "requires": {

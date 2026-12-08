@@ -8,7 +8,11 @@ This is the fork's parked-test channel for iDrive 7. The two components have sep
 
 ## Current catalog
 
-Comfort 0.8.13 and Seats 1.7.21, with MGU Deployer 0.8.35 as the minimum. Choose only the intended component and verify the existing origin and canonical ID. Stop if the Store offers a second ID or asks to replace an unrelated component. Verify settings and the installed pair before resuming automation. The Comfort package has no automatic restart instruction.
+Comfort 0.8.14 and Seats 1.7.22, with MGU Deployer 0.8.35 as the minimum. Choose only the intended component and verify the existing origin and canonical ID. Stop if the Store offers a second ID or asks to replace an unrelated component. Verify settings and the installed pair before resuming automation. The Comfort package has no automatic restart instruction.
+
+Update Seats first while Comfort 0.8.12 is still active. Then select Comfort 0.8.14. Verify the installed pair and settings before resuming automation.
+
+For recovery, Seats 1.7.22 can stay installed with Comfort 0.8.12. Store Undo may offer the rejected 0.8.13 package instead. Verify the exact offered target and use the existing operator-run recovery procedure if the Store cannot select it.
 
 ## Parked favorites check
 

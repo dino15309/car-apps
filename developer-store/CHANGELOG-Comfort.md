@@ -2,6 +2,10 @@
 
 This history covers the developer Store channel and the local builds that led to it. The validation column identifies the evidence for each version.
 
+## 0.8.14
+
+- Repair package payload checksums.
+
 ## 0.8.13
 
 - Preserve automatic movement suppression across a service restart after STOP or manual intervention. A confirmed new cycle can restore ordinary eligibility.
