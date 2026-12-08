@@ -1,10 +1,19 @@
-# Seats and Comfort developer test catalog
+# Seats and Comfort developer Store
 
-For parked iDrive 7 testing. Not an official IterioDev release. Original app names, credits, IDs, and install archives are unchanged. This catalog is separate from the fork's default branch and upstream releases.
+This is the fork's parked-test channel for iDrive 7. The two components have separate histories and retain their canonical IDs.
 
-- Comfort 0.8.5 and Seats 1.7.12 are the archived pair from the previously working installation. GitHub copies are verified by size and SHA-256. Seats is a source package: MGU Store links it with the car's own SDK, so the download bytes match the archive, not necessarily the final on-unit output.
-- This is only a source change. It does not automatically update or restart the car. Never use Update all for this test.
-- Before removing a working app, add this HTTPS catalog and check how the Store lists each source and install ID. If it would install under a suffixed ID, if the selected Comfort version is not 0.8.5, or if the original pair cannot be backed up and restored, stop. Avoid two copies of seat automation. Reinstalls from a new origin can lose settings; this catalog does not perform the old laptop installer's settings checks.
-- Test only while parked and keep the known-good rollback kit. The phone exporter is not part of this build.
+- [Comfort changelog](CHANGELOG-Comfort.md)
+- [Seats changelog](CHANGELOG-Seats.md)
+- [Developer Store catalog](catalog.json) and [Comfort 0.8.13 archive checksum](SHA256SUMS.txt)
 
-Catalog: https://raw.githubusercontent.com/dino15309/car-apps/seats-comfort-dev-store/developer-store/catalog.json
+## Current catalog
+
+Comfort 0.8.13 and Seats 1.7.19, with MGU Deployer 0.8.35 as the minimum. Choose only the intended component and verify the existing origin and canonical ID. Stop if the Store offers a second ID or asks to replace an unrelated component. Verify settings and the installed pair before resuming automation. The Comfort package has no automatic restart instruction.
+
+## Recovery
+
+- [Prior catalog pinned to Comfort 0.8.12 and Seats 1.7.19](https://github.com/dino15309/car-apps/blob/dd3a3e0482eae1b4a022f956ee26480a86b06fb3/developer-store/catalog.json) and [exact Comfort 0.8.12 archive](https://raw.githubusercontent.com/dino15309/car-apps/dd3a3e0482eae1b4a022f956ee26480a86b06fb3/developer-store/packages/iteriodev-comfort%400.8.12.tgz). This is an immutable reference. Store Undo availability and an exact live downgrade from 0.8.13 are unverified.
+- [Archived Comfort 0.8.5 and Seats 1.7.12 baseline](https://github.com/dino15309/car-apps/blob/1c65beff633c4f8a1a7a278f022a52004d9e6d45/developer-store/catalog.json). Retain the existing operator-run laptop recovery kit and checksummed settings backup. Its original version and origin checks still apply. An older version in a separate catalog does not establish a viable rollback route.
+- After any recovery, verify both versions, service state and settings. Treat the automation hold and incomplete recall state as unknown after returning to an older runtime. Deliberate owner verification is required before resuming automation.
+
+Release-note format follows the [iDrive apps release reference](https://github.com/robertnisipeanu/idrive-apps/blob/main/release/README.md).
