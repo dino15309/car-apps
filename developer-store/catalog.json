@@ -4,15 +4,15 @@
     {
       "id": "iteriodev-comfort",
       "kind": "tool",
-      "version": "0.8.14",
+      "version": "0.8.12",
       "title": "Comfort",
-      "description": "Repairs the internal file checksums for the tested Comfort 0.8.13 payload.",
+      "description": "Developer candidate for a separately authorized parked Tailscale test.",
       "author": "IterioDev",
       "artifact": {
-        "name": "iteriodev-comfort@0.8.14.tgz",
-        "size": 96116,
-        "sha256": "2622483e5316b7c5bee488d83e89d611efb03cd35bb11969e7dee02da3ea86bb",
-        "url": "packages/iteriodev-comfort%400.8.14.tgz"
+        "name": "iteriodev-comfort@0.8.12.tgz",
+        "size": 93978,
+        "sha256": "f829dc061e578ba3550855c1707d6e04ef535274b76db85d8eb6081633d1f913",
+        "url": "packages/iteriodev-comfort%400.8.12.tgz"
       },
       "requires": {
         "mgu-deploy": "0.8.35"
